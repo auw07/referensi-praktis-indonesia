@@ -18,10 +18,12 @@ Standar pendaftaran elektronik resmi di Indonesia (CPNS/SSCASN, PPPK, SNBP, BUMN
 | Visa Schengen / Paspor EU | 3,5 × 4,5 cm | 35 × 45 mm | 99 × 128 px | 207 × 266 px | **413 × 531 px** | 7:9 |
 | Visa AS (2×2 inci) | 5,1 × 5,1 cm | 50,8 × 50,8 mm | 144 × 144 px | 300 × 300 px | **600 × 600 px** | 1:1 |
 
-- Tabel lengkap termasuk 2R–4R: [Tabel Ukuran Pas Foto](https://www.toolspraktis.id/tools/tabel-ukuran-pas-foto)
-- Ubah foto 4x6 (472×709 px) langsung di browser tanpa upload server: [Resize Foto 4x6 Online](https://www.toolspraktis.id/tools/resize-foto-4x6-online)
-- Ubah foto 3x4 (354×472 px): [Resize Foto 3x4 Online](https://www.toolspraktis.id/tools/resize-foto-3x4-online)
-- Kompres KTP lokal di browser (<500KB): [Kompres Foto KTP 500KB](https://www.toolspraktis.id/tools/kompres-ktp-500kb-online)
+- Tabel lengkap 2x3, 3x4, 4x6, paspor, & seri 2R–4R: [Tabel Ukuran Pas Foto](https://www.toolspraktis.id/tools/tabel-ukuran-pas-foto)
+- Ubah ukuran foto 3 x 4 online (354 × 472 px @ 300 DPI) langsung di HP tanpa upload: [Ubah Ukuran Foto 3 x 4 Online (3x4 cm)](https://www.toolspraktis.id/tools/resize-foto-3x4-online)
+- Ubah ukuran foto 4x6 (472 × 709 px @ 300 DPI) tanpa terpotong: [Resize Foto 4x6 Online](https://www.toolspraktis.id/tools/resize-foto-4x6-online)
+- Ganti warna latar pas foto jadi merah (`#DB1514`), biru (`#0B63CE`), atau putih 100% di browser: [Ganti Background Pas Foto Online](https://www.toolspraktis.id/tools/ganti-background-pas-foto-online)
+- Perkecil ukuran file JPG sesuai batas portal SSCASN, sekolah, & BUMN tanpa upload server: [Kompres Foto 100KB Online](https://www.toolspraktis.id/tools/kompres-foto-100kb-online) | [Kompres Foto 200KB Online](https://www.toolspraktis.id/tools/kompres-foto-200kb-online) | [Kompres Foto KTP 500KB Online](https://www.toolspraktis.id/tools/kompres-ktp-500kb-online)
+- Panduan ringkas & tabel batas KB pas foto + PDF lokal: [pas-foto-3x4-kompres-100kb-200kb.md](./pas-foto-3x4-kompres-100kb-200kb.md)
 
 ---
 
