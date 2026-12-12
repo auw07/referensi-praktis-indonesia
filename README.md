@@ -117,6 +117,17 @@ Acuan resmi gaji pokok ASN (sambil menunggu penyesuaian baru tahun anggaran 2027
 
 ---
 
+## 8. Referensi Kredit Kendaraan, BPHTB Properti, Biaya Admin 4 Marketplace & Pas Foto 3 x 4 Online
+
+Rangkuman tabel simulasi kredit kendaraan bermotor, pajak transaksi properti, biaya admin seller lintas marketplace 2026, serta alat pas foto lokal browser:
+
+- **Kredit Mobil/Motor, BBNKB 0%, Pajak Progresif & Denda STNK:** [Tabel Cicilan Mobil 2026](https://www.toolspraktis.id/tools/tabel-cicilan-mobil-2026) | [Tabel Cicilan Motor 2026](https://www.toolspraktis.id/tools/tabel-cicilan-motor) | [Tabel DP Persen](https://www.toolspraktis.id/tools/tabel-dp-persen) | [Tabel Balik Nama Kendaraan](https://www.toolspraktis.id/tools/tabel-bea-balik-nama-kendaraan) | [Tabel Pajak Progresif](https://www.toolspraktis.id/tools/tabel-pajak-progresif-kendaraan) | [Tabel Denda Pajak STNK 2026](https://www.toolspraktis.id/tools/tabel-denda-pajak-motor-mobil-stnk-2026)
+- **Pajak Jual Beli Rumah (BPHTB 5% & PPh 2,5%) + KPR:** [Tabel Pajak BPHTB & PPh Properti](https://www.toolspraktis.id/tools/tabel-pajak-jual-beli-tanah-bphtb-pph) | [Tabel Cicilan KPR 2026](https://www.toolspraktis.id/tools/tabel-cicilan-kpr) | [KPR Subsidi FLPP 5%](https://www.toolspraktis.id/tools/tabel-angsuran-kpr-subsidi-2026) | [KPR BRI 2026](https://www.toolspraktis.id/tools/tabel-angsuran-kpr-bri-2026) | [KPR BCA 2026](https://www.toolspraktis.id/tools/tabel-angsuran-kpr-bca-2026)
+- **Biaya Admin 4 Marketplace Seller 2026:** [Perbandingan Fee Marketplace](https://www.toolspraktis.id/tools/perbandingan-fee-marketplace) | [Admin Shopee](https://www.toolspraktis.id/tools/tabel-biaya-admin-shopee) | [Admin TikTok Shop](https://www.toolspraktis.id/tools/tabel-biaya-admin-tiktok-shop) | [Admin Tokopedia](https://www.toolspraktis.id/tools/tabel-biaya-admin-tokopedia) | [Admin Lazada](https://www.toolspraktis.id/tools/tabel-biaya-admin-lazada) | [Kalkulator Admin Shopee](https://www.toolspraktis.id/tools/kalkulator-admin-shopee)
+- **Pas Foto Lokal & UMP 2027:** [ubah ukuran foto 3 x 4 online (Tools Praktis)](https://www.toolspraktis.id/tools/resize-foto-3x4-online) | [Resize Foto 4x6](https://www.toolspraktis.id/tools/resize-foto-4x6-online) | [Ganti Background Pas Foto](https://www.toolspraktis.id/tools/ganti-background-pas-foto-online) | [Tabel UMP & UMK 2027 (52 Wilayah)](https://www.toolspraktis.id/tools/tabel-gaji-ump-umk-2027) | [Dokumen Lengkap Oto, BPHTB & 4 Marketplace](./otomotif-bphtb-seller-marketplace-2026.md)
+
+---
+
 ## Lisensi & Kontribusi
 
 Silakan jadikan referensi, bookmark, atau ajukan PR untuk pembaruan angka regulasi terbaru. Katalog lengkap 125+ kalkulator, utilitas PDF/foto lokal, dan panduan gratis tersedia di [www.toolspraktis.id](https://www.toolspraktis.id).
