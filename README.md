@@ -128,6 +128,16 @@ Rangkuman tabel simulasi kredit kendaraan bermotor, pajak transaksi properti, bi
 
 ---
 
+## 9. Referensi BPHTB UU HKPD 2026 (NPOPTKP Rp80 Jt & Diskon DKI 75%), KUR BRI 6%, Seri Foto R & THR Harian Lepas
+
+Dokumen lengkap: [bphtb-hkpd-2026-kur-bri-seri-foto-r.md](./bphtb-hkpd-2026-kur-bri-seri-foto-r.md)
+
+- **BPHTB Properti 2026:** Batas minimal NPOPTKP nasional **UU HKPD No. 1/2022 = Rp80.000.000** (tarif BPHTB 5% + PPh Final 2,5%; rumah Rp500 jt = total pajak Rp33,5 jt; rumah Rp1 M = Rp71 jt) serta rujukan **Kepgub DKI No. 450/2026** (diskon 75% rumah pertama s.d. Rp1 M) → [Tabel Pajak Jual Beli Tanah BPHTB & PPh](https://www.toolspraktis.id/tools/tabel-pajak-jual-beli-tanah-bphtb-pph)
+- **KUR BRI 6% & Gadai Emas:** [Tabel Angsuran KUR BRI 2026](https://www.toolspraktis.id/tools/tabel-angsuran-kur-bri) | [Tabel Gadai Emas Pegadaian](https://www.toolspraktis.id/tools/tabel-gadai-emas-pegadaian) | [Tabel Admin Transfer Bank](https://www.toolspraktis.id/tools/tabel-biaya-admin-transfer-bank)
+- **Ukuran Cetak Foto & HR/Pajak:** [Tabel Ukuran Foto R (2R–20R)](https://www.toolspraktis.id/tools/tabel-ukuran-foto-r) | [Kalkulator PPN 11% (DPP 11/12)](https://www.toolspraktis.id/tools/kalkulator-ppn-11-dan-12-persen) | [Cara Hitung THR Pekerja Harian Lepas](https://www.toolspraktis.id/panduan/cara-hitung-thr-pekerja-harian-lepas) | [Kalkulator Target Tabungan Bulanan](https://www.toolspraktis.id/tools/kalkulator-target-tabungan-bulanan)
+
+---
+
 ## Lisensi & Kontribusi
 
 Silakan jadikan referensi, bookmark, atau ajukan PR untuk pembaruan angka regulasi terbaru. Katalog lengkap 125+ kalkulator, utilitas PDF/foto lokal, dan panduan gratis tersedia di [www.toolspraktis.id](https://www.toolspraktis.id).
