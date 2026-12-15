@@ -138,6 +138,17 @@ Dokumen lengkap: [bphtb-hkpd-2026-kur-bri-seri-foto-r.md](./bphtb-hkpd-2026-kur-
 
 ---
 
+## 10. Klaster Q1 2027: Pajak THR TER, Batas & Denda SPT Coretax 2026, KUR BRI 2027, Nabung Harian & Umur
+
+Dokumen lengkap: [panduan-q1-2027-spt-coretax-pajak-thr-kur-tabungan.md](./panduan-q1-2027-spt-coretax-pajak-thr-kur-tabungan.md)
+
+- **Pajak THR 2027 (TER PP 58/2023) & THR H-7:** [Tabel Potongan Pajak THR 2027](https://www.toolspraktis.id/tools/tabel-potongan-pajak-thr-2027-ter) | [Tabel THR Karyawan 2027](https://www.toolspraktis.id/tools/tabel-thr-karyawan-2027) | [Tabel UMP & UMK 2027 (52 Wilayah)](https://www.toolspraktis.id/tools/tabel-gaji-ump-umk-2027)
+- **SPT Tahunan 2026 Coretax (Batas OP 31 Mar / Badan 30 Apr 2027):** [Tabel Batas & Denda SPT Coretax](https://www.toolspraktis.id/tools/tabel-batas-denda-spt-tahunan-2026-coretax) | [Tabel PTKP & PPh 21 2027](https://www.toolspraktis.id/tools/tabel-ptkp-pph-21-2027) | [Panduan Lapor SPT Coretax DJP](https://www.toolspraktis.id/panduan/cara-lapor-spt-tahunan-2026-coretax-djp)
+- **KUR BRI 2027 (3% & 6%), KPR & Regulasi Harian:** [Tabel Angsuran KUR BRI 2027](https://www.toolspraktis.id/tools/tabel-angsuran-kur-bri-2027) | [Tabel KUR BRI 2026](https://www.toolspraktis.id/tools/tabel-angsuran-kur-bri) | [Tabel BRI Non-KUR](https://www.toolspraktis.id/tools/tabel-angsuran-bri-non-kur) | [Tabel KPR Subsidi FLPP](https://www.toolspraktis.id/tools/tabel-angsuran-kpr-subsidi-2026) | [Kalkulator PPN 11% & 12%](https://www.toolspraktis.id/tools/kalkulator-ppn-11-dan-12-persen) | [Tabel BPJS Mandiri 2026](https://www.toolspraktis.id/tools/tabel-iuran-bpjs-mandiri-2026)
+- **Tabungan, Umur & Utilitas Pas Foto Tools Praktis:** [Tabel Nabung 10rb–50rb/Hari](https://www.toolspraktis.id/tools/tabel-nabung-10rb-20rb-per-hari) | [Tabel Umur Tahun Lahir 2026 & 2027](https://www.toolspraktis.id/tools/tabel-umur-tahun-lahir-2026-2027) | [ubah ukuran foto 3 x 4 online](https://www.toolspraktis.id/tools/resize-foto-3x4-online)
+
+---
+
 ## Lisensi & Kontribusi
 
 Silakan jadikan referensi, bookmark, atau ajukan PR untuk pembaruan angka regulasi terbaru. Katalog lengkap 125+ kalkulator, utilitas PDF/foto lokal, dan panduan gratis tersedia di [www.toolspraktis.id](https://www.toolspraktis.id).
