@@ -149,6 +149,16 @@ Dokumen lengkap: [panduan-q1-2027-spt-coretax-pajak-thr-kur-tabungan.md](./pandu
 
 ---
 
+## 11. Simulasi Kredit & Pembiayaan Bank 2027 (KUR Mandiri/BRI, Non-KUR & KPR FLPP)
+
+Dokumen lengkap: [simulasi-kredit-2027-kur-mandiri-bri-non-kur-kpr-flpp.md](./simulasi-kredit-2027-kur-mandiri-bri-non-kur-kpr-flpp.md)
+
+- **KUR 2026–2027 (Super Mikro 3% & Mikro/Kecil 6%):** [Tabel Angsuran KUR Mandiri 2027](https://www.toolspraktis.id/tools/tabel-angsuran-kur-mandiri-2027) | [Tabel KUR Mandiri 2026](https://www.toolspraktis.id/tools/tabel-angsuran-kur-mandiri) | [Tabel Angsuran KUR BRI 2026](https://www.toolspraktis.id/tools/tabel-angsuran-kur-bri) | [Tabel KUR BRI 2027](https://www.toolspraktis.id/tools/tabel-angsuran-kur-bri-2027)
+- **Pinjaman BRI Non-KUR 2027 (Kupedes 1% Flat & BRIGuna ~10% Efektif):** [Tabel Pinjaman BRI Non-KUR 2027](https://www.toolspraktis.id/tools/tabel-angsuran-bri-non-kur-2027) | [Tabel BRI Non-KUR 2026](https://www.toolspraktis.id/tools/tabel-angsuran-bri-non-kur) | [Tabel Angsuran BRIGuna Karya & Purna BRI](https://www.toolspraktis.id/tools/tabel-angsuran-briguna-bri)
+- **KPR Subsidi FLPP 5% Tetap, BPJS & Cetak Foto:** [Tabel KPR Subsidi FLPP 2027](https://www.toolspraktis.id/tools/tabel-angsuran-kpr-subsidi-flpp-2027) | [Tabel KPR Subsidi FLPP 2026](https://www.toolspraktis.id/tools/tabel-angsuran-kpr-subsidi-2026) | [Tabel Iuran BPJS Mandiri 2026](https://www.toolspraktis.id/tools/tabel-iuran-bpjs-mandiri-2026) | [Tabel Ukuran Foto Seri R](https://www.toolspraktis.id/tools/tabel-ukuran-foto-r)
+
+---
+
 ## Lisensi & Kontribusi
 
 Silakan jadikan referensi, bookmark, atau ajukan PR untuk pembaruan angka regulasi terbaru. Katalog lengkap 125+ kalkulator, utilitas PDF/foto lokal, dan panduan gratis tersedia di [www.toolspraktis.id](https://www.toolspraktis.id).
