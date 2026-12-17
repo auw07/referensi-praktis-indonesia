@@ -159,6 +159,16 @@ Dokumen lengkap: [simulasi-kredit-2027-kur-mandiri-bri-non-kur-kpr-flpp.md](./si
 
 ---
 
+---
+
+## 12. Solusi Berkas e-KTP ≤500KB (0,5 MB), Anuitas KUR BRI 3%–9% & Target Tabungan Harian
+
+Dokumen lengkap: [panduan-kompres-ktp-500kb-kur-bri-2026-target-tabungan.md](./panduan-kompres-ktp-500kb-kur-bri-2026-target-tabungan.md)
+
+- **Kompres Foto & e-KTP Lokal (Client-Side HTML5 Canvas):** [Kompres & Resize Foto KTP ≤500KB Online](https://www.toolspraktis.id/tools/kompres-ktp-500kb-online) | [Tips Kompres Scan KTP 500KB NIK Tetap Jelas](https://www.toolspraktis.id/panduan/cara-kompres-foto-ktp-500kb-tetap-terbaca) | [Kompres Foto 200KB Online di HP](https://www.toolspraktis.id/tools/kompres-foto-200kb-online)
+- **Anuitas KUR BRI 3%–9% vs Non-KUR:** [Tabel Angsuran KUR BRI 2026 Lengkap](https://www.toolspraktis.id/tools/tabel-angsuran-kur-bri) | [Tabel Pinjaman BRI Non-KUR 2026](https://www.toolspraktis.id/tools/tabel-angsuran-bri-non-kur) | [Tabel Angsuran BRIGuna BRI](https://www.toolspraktis.id/tools/tabel-angsuran-briguna-bri)
+- **Konversi Target Tabungan Harian:** [Kalkulator Target Tabungan Harian & Bulanan](https://www.toolspraktis.id/tools/kalkulator-target-tabungan-bulanan) | [Tabel Nabung 10rb–50rb per Hari](https://www.toolspraktis.id/tools/tabel-nabung-10rb-20rb-per-hari)
+
 ## Lisensi & Kontribusi
 
 Silakan jadikan referensi, bookmark, atau ajukan PR untuk pembaruan angka regulasi terbaru. Katalog lengkap 125+ kalkulator, utilitas PDF/foto lokal, dan panduan gratis tersedia di [www.toolspraktis.id](https://www.toolspraktis.id).
