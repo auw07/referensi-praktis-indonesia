@@ -169,6 +169,15 @@ Dokumen lengkap: [panduan-kompres-ktp-500kb-kur-bri-2026-target-tabungan.md](./p
 - **Anuitas KUR BRI 3%–9% vs Non-KUR:** [Tabel Angsuran KUR BRI 2026 Lengkap](https://www.toolspraktis.id/tools/tabel-angsuran-kur-bri) | [Tabel Pinjaman BRI Non-KUR 2026](https://www.toolspraktis.id/tools/tabel-angsuran-bri-non-kur) | [Tabel Angsuran BRIGuna BRI](https://www.toolspraktis.id/tools/tabel-angsuran-briguna-bri)
 - **Konversi Target Tabungan Harian:** [Kalkulator Target Tabungan Harian & Bulanan](https://www.toolspraktis.id/tools/kalkulator-target-tabungan-bulanan) | [Tabel Nabung 10rb–50rb per Hari](https://www.toolspraktis.id/tools/tabel-nabung-10rb-20rb-per-hari)
 
+---
+
+## 13. Gadai Emas Pegadaian, BPJS Mandiri, PPN DPP 11/12 & Ukuran Foto Seri R (2026)
+
+Dokumen lengkap: [panduan-gadai-emas-bpjs-ppn-ukuran-foto-r-2026.md](./panduan-gadai-emas-bpjs-ppn-ukuran-foto-r-2026.md)
+
+- **Privasi e-KTP & Foto Cetak:** [Kompres Foto KTP 500KB Online Tanpa Upload Server](https://www.toolspraktis.id/tools/kompres-ktp-500kb-online) | [Ganti Background Pas Foto Merah & Biru](https://www.toolspraktis.id/tools/ganti-background-pas-foto-online) | [Tabel Ukuran Foto Seri R (2R–20R)](https://www.toolspraktis.id/tools/tabel-ukuran-foto-r)
+- **Gadai Emas, BPJS, PPN & Usia:** [Tabel Gadai Emas Pegadaian 2026 (1–100g)](https://www.toolspraktis.id/tools/tabel-gadai-emas-pegadaian) | [Tabel Iuran BPJS Mandiri 2026](https://www.toolspraktis.id/tools/tabel-iuran-bpjs-mandiri-2026) | [Kalkulator PPN 11% (DPP 11/12) & 12%](https://www.toolspraktis.id/tools/kalkulator-ppn-11-dan-12-persen) | [Hitung Umur dari Tanggal Lahir 2026 & 2027](https://www.toolspraktis.id/tools/hitung-umur-dari-tanggal-lahir)
+
 ## Lisensi & Kontribusi
 
 Silakan jadikan referensi, bookmark, atau ajukan PR untuk pembaruan angka regulasi terbaru. Katalog lengkap 125+ kalkulator, utilitas PDF/foto lokal, dan panduan gratis tersedia di [www.toolspraktis.id](https://www.toolspraktis.id).
