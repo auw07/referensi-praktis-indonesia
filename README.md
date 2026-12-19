@@ -178,6 +178,11 @@ Dokumen lengkap: [panduan-gadai-emas-bpjs-ppn-ukuran-foto-r-2026.md](./panduan-g
 - **Privasi e-KTP & Foto Cetak:** [Kompres Foto KTP 500KB Online Tanpa Upload Server](https://www.toolspraktis.id/tools/kompres-ktp-500kb-online) | [Ganti Background Pas Foto Merah & Biru](https://www.toolspraktis.id/tools/ganti-background-pas-foto-online) | [Tabel Ukuran Foto Seri R (2R–20R)](https://www.toolspraktis.id/tools/tabel-ukuran-foto-r)
 - **Gadai Emas, BPJS, PPN & Usia:** [Tabel Gadai Emas Pegadaian 2026 (1–100g)](https://www.toolspraktis.id/tools/tabel-gadai-emas-pegadaian) | [Tabel Iuran BPJS Mandiri 2026](https://www.toolspraktis.id/tools/tabel-iuran-bpjs-mandiri-2026) | [Kalkulator PPN 11% (DPP 11/12) & 12%](https://www.toolspraktis.id/tools/kalkulator-ppn-11-dan-12-persen) | [Hitung Umur dari Tanggal Lahir 2026 & 2027](https://www.toolspraktis.id/tools/hitung-umur-dari-tanggal-lahir)
 
+## 14. Balik Nama Kendaraan (BBNKB II 0%), DP Mobil, TER PPh 21 & Nilai Rapor 2026
+
+- **Dokumen Lengkap:** [panduan-balik-nama-kendaraan-dp-mobil-ter-pph21-nilai-rapor-2026.md](./panduan-balik-nama-kendaraan-dp-mobil-ter-pph21-nilai-rapor-2026.md)
+- **Tautan Kalkulator & Tabel Resmi:** [Tabel Biaya Balik Nama Kendaraan Bekas 2026](https://www.toolspraktis.id/tools/tabel-bea-balik-nama-kendaraan) | [Hitung DP & Cicilan Mobil](https://www.toolspraktis.id/tools/hitung-dp-dan-cicilan-mobil) | [Tabel TER PPh 21 (A, B, C)](https://www.toolspraktis.id/tools/tabel-ter-pph-21) | [Kalkulator Nilai Rapor Semester](https://www.toolspraktis.id/tools/kalkulator-nilai-rapor-semester) | [Hitung Nilai Rata-Rata Siswa](https://www.toolspraktis.id/tools/hitung-nilai-rata-rata-siswa) | [Kalkulator Bobot Nilai Tugas, UTS & UAS](https://www.toolspraktis.id/tools/kalkulator-bobot-nilai-tugas-uts-uas) | [Kalkulator Cicilan HP Tanpa Kartu Kredit](https://www.toolspraktis.id/tools/kalkulator-cicilan-hp-tanpa-kartu-kredit) | [Tabel Gaji PNS & PPPK 2027](https://www.toolspraktis.id/tools/tabel-gaji-pns-pppk-2027)
+
 ## Lisensi & Kontribusi
 
 Silakan jadikan referensi, bookmark, atau ajukan PR untuk pembaruan angka regulasi terbaru. Katalog lengkap 125+ kalkulator, utilitas PDF/foto lokal, dan panduan gratis tersedia di [www.toolspraktis.id](https://www.toolspraktis.id).
