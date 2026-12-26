@@ -183,6 +183,16 @@ Dokumen lengkap: [panduan-gadai-emas-bpjs-ppn-ukuran-foto-r-2026.md](./panduan-g
 - **Dokumen Lengkap:** [panduan-balik-nama-kendaraan-dp-mobil-ter-pph21-nilai-rapor-2026.md](./panduan-balik-nama-kendaraan-dp-mobil-ter-pph21-nilai-rapor-2026.md)
 - **Tautan Kalkulator & Tabel Resmi:** [Tabel Biaya Balik Nama Kendaraan Bekas 2026](https://www.toolspraktis.id/tools/tabel-bea-balik-nama-kendaraan) | [Hitung DP & Cicilan Mobil](https://www.toolspraktis.id/tools/hitung-dp-dan-cicilan-mobil) | [Tabel TER PPh 21 (A, B, C)](https://www.toolspraktis.id/tools/tabel-ter-pph-21) | [Kalkulator Nilai Rapor Semester](https://www.toolspraktis.id/tools/kalkulator-nilai-rapor-semester) | [Hitung Nilai Rata-Rata Siswa](https://www.toolspraktis.id/tools/hitung-nilai-rata-rata-siswa) | [Kalkulator Bobot Nilai Tugas, UTS & UAS](https://www.toolspraktis.id/tools/kalkulator-bobot-nilai-tugas-uts-uas) | [Kalkulator Cicilan HP Tanpa Kartu Kredit](https://www.toolspraktis.id/tools/kalkulator-cicilan-hp-tanpa-kartu-kredit) | [Tabel Gaji PNS & PPPK 2027](https://www.toolspraktis.id/tools/tabel-gaji-pns-pppk-2027)
 
+## 15. Klaster Lengkap Q1 2027: SNBP, Libur Nasional, BPJS Mandiri, KUR 4 Bank Himbara & Gaji Bersih
+
+Dokumen lengkap: [panduan-q1-2027-snbp-libur-bpjs-kur-himbara-gaji-bersih.md](./panduan-q1-2027-snbp-libur-bpjs-kur-himbara-gaji-bersih.md)
+
+- **Pendidikan & Kalender 2027:** [Kalkulator Nilai Rapor SNBP 2027](https://www.toolspraktis.id/tools/kalkulator-nilai-rapor-snbp-2027) | [Kalender Libur Nasional & Cuti Bersama 2027](https://www.toolspraktis.id/tools/kalender-libur-nasional-cuti-bersama-2027) | [Tabel Iuran BPJS Mandiri 2027](https://www.toolspraktis.id/tools/tabel-iuran-bpjs-mandiri-2027)
+- **KUR 4 Bank Himbara & KPR 2027:** [Tabel KUR BNI 2027](https://www.toolspraktis.id/tools/tabel-angsuran-kur-bni-2027) | [Tabel KUR BSI 2027](https://www.toolspraktis.id/tools/tabel-angsuran-kur-bsi-2027) | [Tabel KUR BRI 2027](https://www.toolspraktis.id/tools/tabel-angsuran-kur-bri-2027) | [Tabel KPR Subsidi FLPP 2027](https://www.toolspraktis.id/tools/tabel-angsuran-kpr-subsidi-flpp-2027)
+- **Gaji Bersih 2027 & Pas Foto Tools Praktis:** [Tabel Gaji Bersih 2027](https://www.toolspraktis.id/tools/tabel-gaji-bersih-2027) | [Tabel UMP & UMK 2027](https://www.toolspraktis.id/tools/tabel-gaji-ump-umk-2027) | [Resize Foto 3x4 Online](https://www.toolspraktis.id/tools/resize-foto-3x4-online) | [Resize Foto 4x6 Online](https://www.toolspraktis.id/tools/resize-foto-4x6-online)
+
+---
+
 ## Lisensi & Kontribusi
 
 Silakan jadikan referensi, bookmark, atau ajukan PR untuk pembaruan angka regulasi terbaru. Katalog lengkap 125+ kalkulator, utilitas PDF/foto lokal, dan panduan gratis tersedia di [www.toolspraktis.id](https://www.toolspraktis.id).
